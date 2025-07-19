@@ -1,4 +1,4 @@
-# ShigotoForm - GuessDoc
+# ShigotoForm - Design Docs
 
 ---
 
